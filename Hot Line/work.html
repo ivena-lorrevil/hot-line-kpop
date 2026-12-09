@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; Work // HOT LINE</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav-wrap">
+      <a href="index.html" class="brand-logo">
+        <span class="chrome-text">HOT LINE</span>
+        <span class="brand-pill">K-Pop Studio</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle">MENU</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="work.html" class="active">Work</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Services &amp; Selected Work</p>
+        <h1 class="chrome-text">COMEBACK PACKAGES</h1>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-bottom: 4rem;">
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">Package 01</span>
+          <h3 class="card-title">Album Concept &amp; Packaging</h3>
+          <p class="card-text">Complete physical album direction including cover art, photocard frames, CD face graphics, and lyric booklet typography.</p>
+          <a href="contact.html" class="btn btn-outline">Book Package</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">Package 02</span>
+          <h3 class="card-title">Title Track Logo &amp; Chrome Type</h3>
+          <p class="card-text">Custom 3D metallic, pearl, or Y2K emblem lettering tailored for single releases, teasers, and merchandise drops.</p>
+          <a href="contact.html" class="btn btn-outline">Book Package</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <span class="tag">Package 03</span>
+          <h3 class="card-title">Era Moodboard &amp; Stage Direction</h3>
+          <p class="card-text">Color scripts, fabric/texture lookbooks, and visual guidelines for music video sets and concert visuals.</p>
+          <a href="contact.html" class="btn btn-outline">Book Package</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Portfolio Archive</p>
+        <h2>Selected Concept Pieces</h2>
+      </div>
+    </div>
+
+    <div class="grid-3" id="cmsGrid"></div>
+  </main>
+
+  <div class="modal-backdrop" id="conceptModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal">CLOSE ✕</button>
+      <img id="modalImg" src="" alt="" class="modal-img">
+      <div class="card-body">
+        <span class="tag" id="modalTag"></span>
+        <h3 class="card-title" id="modalTitle"></h3>
+        <p class="card-text" id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-wrap">
+      <span>© 2026 HOT LINE VISUAL STUDIO</span>
+      <span>SERVICES &amp; PORTFOLIO ARCHIVE</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
